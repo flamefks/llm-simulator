@@ -1,0 +1,20 @@
+.gocache/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# Go build/test artifacts
+bin/
+dist/
+*.exe
+*.test
+*.out
+coverage.*
